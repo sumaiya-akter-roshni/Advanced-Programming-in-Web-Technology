@@ -18,7 +18,7 @@ export class ProductsService {
     const saved = await this.productsRepo.save(product);
     return { message: 'Product created successfully', data: saved };
   }
-
+ 
   async findAll() {
     const data = await this.productsRepo.find({ order: { createdAt: 'DESC' } });
     return { message: 'Products fetched successfully', count: data.length, data };
