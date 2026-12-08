@@ -32,7 +32,7 @@ function App() {
       />
 
       <div className="container">
-        <h2 className="welcome">Welcome back, Your Name</h2>
+        <h2 className="welcome">Welcome back, Sumaiya Akter Roshni</h2>
 
         <div className="summary">
           <StatBadge label="Total Students" value={students.length} />
