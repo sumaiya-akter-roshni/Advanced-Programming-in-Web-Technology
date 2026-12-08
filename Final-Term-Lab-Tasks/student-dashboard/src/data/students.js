@@ -1,7 +1,7 @@
 export const students = [
   {
-    id: '23-00001-1',
-    name: 'Your Full Name',
+    id: '23-53027-1',
+    name: 'Rafia AKter',
     avatar: '/avatars/student1.png',
     gpa: 3.85,
     major: 'Software Engineering',
@@ -12,8 +12,8 @@ export const students = [
     ],
   },
   {
-    id: '23-00002-1',
-    name: 'Siam Full Name',
+    id: '23-83030-1',
+    name: 'Alif Hossain',
     avatar: '/avatars/student2.png',
     gpa: 3.62,
     major: 'Computer Engineering',
@@ -24,8 +24,8 @@ export const students = [
     ],
   },
   {
-    id: '23-00003-1',
-    name: 'Groupmate One',
+    id: '24-09693-1',
+    name: 'Kashfiya Rahman',
     avatar: '/avatars/student3.png',
     gpa: 3.74,
     major: 'Information Systems',
@@ -36,8 +36,8 @@ export const students = [
     ],
   },
   {
-    id: '23-00004-1',
-    name: 'Groupmate Two',
+    id: '23-84029-1',
+    name: 'Lamia AKter',
     avatar: '/avatars/student4.png',
     gpa: 3.48,
     major: 'Software Engineering',

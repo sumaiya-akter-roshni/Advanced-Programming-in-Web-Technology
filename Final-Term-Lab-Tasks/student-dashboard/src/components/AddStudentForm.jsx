@@ -63,7 +63,7 @@ function AddStudentForm() {
     addStudent({
       id: form.id.trim(),
       name: form.name.trim(),
-      avatar: `https://api.dicebear.com/9.x/adventurer/png?seed=${form.id.trim()}`,
+      avatar: '/avatars/default.png',
       gpa: Number(form.gpa),
       major: form.major,
       credits: 0,

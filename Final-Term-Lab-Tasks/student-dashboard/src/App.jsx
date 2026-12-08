@@ -25,13 +25,13 @@ function App() {
 
   return (
     <div className={`app ${theme}`}>
-      <div className="container">
-        <DashboardHeader
-          title="Student Dashboard"
-          tagline="Advanced Web Technology · Final Term Lab"
-          favoriteCount={favorites.length}
-        />
+      <DashboardHeader
+        title="Student Dashboard"
+        tagline="Advanced Web Technology · Final Term Lab"
+        favoriteCount={favorites.length}
+      />
 
+      <div className="container">
         <h2 className="welcome">Welcome back, Your Name</h2>
 
         <div className="summary">
@@ -81,7 +81,7 @@ function App() {
           <p className="no-results">No students found.</p>
         )}
 
-        <footer className="footer">Made by Your Name · AIUB</footer>
+        <footer className="footer">AIUB</footer>
       </div>
     </div>
   );
